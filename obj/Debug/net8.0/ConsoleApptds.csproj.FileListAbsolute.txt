@@ -1,0 +1,14 @@
+E:\ConsoleApptds\obj\Debug\net8.0\ConsoleApptds.GeneratedMSBuildEditorConfig.editorconfig
+E:\ConsoleApptds\obj\Debug\net8.0\ConsoleApptds.AssemblyInfoInputs.cache
+E:\ConsoleApptds\obj\Debug\net8.0\ConsoleApptds.AssemblyInfo.cs
+E:\ConsoleApptds\obj\Debug\net8.0\ConsoleApptds.csproj.CoreCompileInputs.cache
+E:\ConsoleApptds\bin\Debug\net8.0\ConsoleApptds.exe
+E:\ConsoleApptds\bin\Debug\net8.0\ConsoleApptds.deps.json
+E:\ConsoleApptds\bin\Debug\net8.0\ConsoleApptds.runtimeconfig.json
+E:\ConsoleApptds\bin\Debug\net8.0\ConsoleApptds.dll
+E:\ConsoleApptds\bin\Debug\net8.0\ConsoleApptds.pdb
+E:\ConsoleApptds\obj\Debug\net8.0\ConsoleApptds.dll
+E:\ConsoleApptds\obj\Debug\net8.0\refint\ConsoleApptds.dll
+E:\ConsoleApptds\obj\Debug\net8.0\ConsoleApptds.pdb
+E:\ConsoleApptds\obj\Debug\net8.0\ConsoleApptds.genruntimeconfig.cache
+E:\ConsoleApptds\obj\Debug\net8.0\ref\ConsoleApptds.dll
